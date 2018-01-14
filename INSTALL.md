@@ -1,4 +1,4 @@
-# 安裝方式
+# (二) 安裝方式
 0. 建立 bbs,bbsadm 帳號(兩者的 home/UID/GID 可以是同一個)
 bbs 的 shell 該是 ~bbs/bin/bbsrf
 
@@ -18,7 +18,8 @@ git clone https://github.com/clamtestbbs/wd_pure && cd wd_pure && cp -r sample/b
 
 7. 進 `src/util` , `make clean install`
 
-8. ~~su bbs~~ `~/bin/mbbsd 8888 && telnet 0 8888` 試跑看看能不能跑
+8. ~~su bbs~~ ( `bbsrf` 尚在修改中 :p )
+ `~/bin/mbbsd 8888 && telnet 0 8888` 試跑看看能不能跑
 
 9. 編輯各種畫面 (`~bbs/etc`)
 
