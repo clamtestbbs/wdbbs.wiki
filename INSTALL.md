@@ -23,4 +23,6 @@ git clone https://github.com/clamtestbbs/wd_pure && cd wd_pure && cp -r sample/b
 
 9. 編輯各種畫面 (`~bbs/etc`)
 
-10. 有問題請提 issue 或直接 pull request :)
+10. 隨便申請一個不存在的新 ID 後, 執行 `setuser 11111111111111111111111111111111 <該ID>`, 即可讓指定ID取得站長權限
+
+11. 有問題請提 issue 或直接 pull request :)
