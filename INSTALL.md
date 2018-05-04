@@ -11,7 +11,7 @@ libncurses-dev 或 lib32ncurses-dev
 
 可自行至 http://crufty.net/ftp/pub/sjg/ 下載最新版本的 bmake，
 
-並在資料夾下執行 `./bootstrap && ./bootstrap op=install` 來安裝
+並在資料夾下以 root 執行 `./bootstrap && ./bootstrap op=install` 來安裝
 
 # 安裝方式
 
