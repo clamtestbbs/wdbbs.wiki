@@ -29,10 +29,12 @@ git clone https://github.com/clamtestbbs/wdbbs && cd wdbbs && cp -r sample/bbs /
 
 7. 進 `src/util` , `bmake clean all install`
 
-8. `su bbs` 或是 `~/bin/mbbsd 8888 && telnet 0 8888` 試跑看看能不能跑
+8. 回到主目錄 , `bmake clean`
 
-9.  編輯各種畫面 (`~bbs/etc`)
+9. `su bbs` 或是 `~/bin/mbbsd 8888 && telnet 0 8888` 試跑看看能不能跑
 
-10. 隨便申請一個不存在的新 ID 後, 執行 `setuser 11111111111111111111111111111111 <該ID>`, 即可讓指定ID取得站長權限
+10.  編輯各種畫面 (`~bbs/etc`)
 
-11. 有問題請提 issue 或直接 pull request :)
+11. 隨便申請一個不存在的新 ID 後, 執行 `setuser 11111111111111111111111111111111 <該ID>`, 即可讓指定ID取得站長權限
+
+12. 有問題請提 issue 或直接 pull request :)
