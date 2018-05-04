@@ -7,6 +7,11 @@ bmake
 clang
 libncurses-dev 或 lib32ncurses-dev
 ```
+若部分平臺(如：CentOS、Cygwin)沒有提供 bmake 套件，
+
+可自行至 http://crufty.net/ftp/pub/sjg/ 下載最新版本的 bmake，
+
+並在資料夾下執行 `./bootstrap && ./bootstrap op=install` 來安裝
 
 # 安裝方式
 
