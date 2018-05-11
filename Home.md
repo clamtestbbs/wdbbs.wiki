@@ -34,7 +34,7 @@ libncurses-devel
         ~bbs/etc        -> 系統文件/資料
         ~bbs/home       -> 使用者的 home
         ~bbs/man        -> 精華區目錄
-        ~bbs/src        -> bbs 原始程式碼
+        ~bbs/wdbbs      -> bbs 原始程式碼
                 /WD     -> bbs 主程式
                 /SO     -> DSO 程式
                 /include-> 一些設定/定義檔
@@ -46,7 +46,8 @@ libncurses-devel
 
 # 安裝方式
 
-0. 建立 bbs,bbsadm 帳號(兩者的 home/UID/GID 可以是同一個)
+0. 建立 bbs,bbsadm 帳號(兩者的家目錄(`/home/bbs`)/UID/GID 要是同一個)
+
 bbs 的 shell 請另外改成 ~bbs/bin/bbsrf2
 
 1. 用 `bbsadm` 建立 bbs 下的目錄
