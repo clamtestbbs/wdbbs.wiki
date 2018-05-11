@@ -19,7 +19,7 @@ libncurses-dev 或 lib32ncurses-dev
 
 # BBS 目錄說明
 
-簡單講一下該有哪些目錄 ... ( ~bbs 代表 BBS 家目錄 )
+簡單講一下該有哪些目錄 ... ( `~bbs` 代表 BBS 家目錄 )
 
         ~bbs/bin        -> 放執行檔
         ~bbs/tmp        -> 系統 temp
