@@ -7,9 +7,12 @@ FreeBSD 11.1-RELEASE , GNU/Linux 各發行版 , Cygwin on Windows 10
 請先安裝以下套件：
 
 ```
-bmake
+gcc
+make
 clang
-libncurses-dev 或 lib32ncurses-dev
+vim (或其他你習慣的編輯器,可以編輯 Big5 編碼的檔案)
+libcrypt-devel
+libncurses-devel
 ```
 若部分平臺(如：CentOS、Cygwin)沒有提供 bmake 套件，
 
