@@ -1,6 +1,6 @@
 # 可安裝的環境：
 
-FreeBSD 11.1-RELEASE , GNU/Linux 各發行版 , Cygwin on Windows 10
+FreeBSD 11.x , GNU/Linux 各發行版 , Cygwin on Windows 10
 
 # 所需套件
 
@@ -40,24 +40,20 @@ libncurses-devel
                 /include-> 一些設定/定義檔
                 /util   -> 一些工具程式
 
-目前從 `sample/bbs/` 複製所有檔案到 BBS 下應該都可以裝起來
-
-若仍有問題請至 http://ftp.isu.edu.tw/pub/Unix/BBS/WD/tarball/ 抓 snap 檔套上去
+目前從 `sample/bbs/` 複製底下所有檔案到 BBS 下應該都可以裝起來
 
 # 安裝方式
 
-0. 建立 bbs,bbsadm 帳號(兩者的家目錄(`/home/bbs`)/UID/GID 要是同一個)
+0. 建立 bbs 帳號
 
-bbs 的 shell 請另外改成 ~bbs/bin/bbsrf2
-
-1. 用 `bbsadm` 建立 bbs 下的目錄
+1. 用 `bbs` 建立 bbs 下的目錄
 
 2. 用 `bbsadm` 把 https://github.com/clamtestbbs/wdbbs/release 下的東西抓回去,按照BBS目錄說明擺置
 
 ```sh
 cd ~ && \
-curl -L https://github.com/clamtestbbs/wdbbs/archive/v2.9-ctb.0.001-stable1.tar.gz | tar -zxv \
-&& cd wdbbs-2.9-ctb.0.001-stable1 && cp -r sample/bbs ../../
+curl -L https://github.com/clamtestbbs/wdbbs/archive/v2.9-ctb.0.001-stable2.tar.gz | tar -zxv \
+&& cd wdbbs-2.9-ctb.0.001-stable2 && cp -r sample/bbs ../../
 ```
 3. 複製 `sample/wdbbs.conf` 到上層的主目錄 , 編輯 `wdbbs.conf` , 改成貴站的資料
 
